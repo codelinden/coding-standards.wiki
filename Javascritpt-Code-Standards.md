@@ -8,12 +8,9 @@
 7. Ensure variables, constants and function names are written in camelCase, and they must be both descriptive and succinct. Asking chatGPT for these names is recommended. [Example](https://github.com/codelinden/coding-standards/wiki/Javascritpt-Code-Standards#4-ensure-variables-constants-and-function-names-are-written-in-camelcase-and-they-must-be-both-descriptive-and-succinct)
 8. Maintain a single empty line to separate functions for clarity. [Example](https://github.com/codelinden/coding-standards/wiki/Javascritpt-Code-Standards)
 9. Ensure thorough documentation with extensive comments in the code. [Example](https://github.com/codelinden/coding-standards/wiki/Javascritpt-Code-Standards#5-maintain-a-single-empty-line-to-separate-functions-for-clarity)
-10. Comment format: Utilize the // format for comments, ensuring there is a space immediately following // . Comments should be lowercase letter, except the first word, which should be capitalized, and they must conclude with a full stop.[Example](https://github.com/codelinden/coding-standards/wiki/Javascritpt-Code-Standards#6-comment-format-utilize-the--format-for-comments)
-11. API Keys can never be exposed to the front end, first discuss with CTO before any testing or beta integration. Organisation currently uses pre signed URL's or Secrets Manager.
-12. Indent using tabs and not spaces. User '[https://prettier.io/playground/](https://prettier.io/playground/)' and select tab width 4. --tab-width 
-4
-
-
+10. Comment format: Utilize the // format for comments, ensuring there is a space immediately following // . Comments should be lowercase letter, except the first word, which should be capitalized, and they must conclude with a full stop.
+11. Ensure comments are both succinct and adequately descriptive. [Examples](https://github.com/codelinden/coding-standards/wiki/Comment-examples)
+12. Variable declarations and Querying elements ect should be placed at the beginning of a function or script. [Examples](https://github.com/codelinden/coding-standards/wiki/Comment-examples)
 
 # Javascritpt Code Standards
 
@@ -54,7 +51,7 @@ const text = alert("Hello World");
 
 # Code Examples
 
-## 1. Always check for the existence of an element before querying it to prevent undefined errors.
+## Always check for the existence of an element before querying it to prevent undefined errors.
 
 ```
 const element = document.getElementById("myElement");
@@ -66,7 +63,7 @@ if (element) {
   console.log("myElement does not exist.");
 }
 ```
-## 2. Minimize the occurrence of timeouts and, wherever feasible, implement or utilize event listeners.
+## Minimize the occurrence of timeouts and, wherever feasible, implement or utilize event listeners.
 ```
 // Register the event listener for the 'doXyz' event.
 document.addEventListener("doXyz", function(e) {
@@ -94,7 +91,7 @@ function triggerDoXyzEvent() {
 // Trigger the event.
 triggerDoXyzEvent();
 ```
-## 3. Use the args parameter as an array.
+## Use the args parameter as an array.
 ```
 // Create a function using args.
 function exampleFunction(args) {
@@ -113,7 +110,7 @@ var userDetails = {
 // Call the function with the userDetails object.
 exampleFunction(userDetails);
 ```
-## 4. Ensure variables, constants and function names are written in camelCase, and they must be both descriptive and succinct.
+## Ensure variables, constants and function names are written in camelCase, and they must be both descriptive and succinct.
 ```
 // Correct.
 const maxLoginAttempts = 3;
@@ -128,7 +125,7 @@ function toggleLoginButtonVisibility(elementId) {}
 function show_hideLoginButton_onClick(elementId) {
 
 ```
-## 5. Maintain a single empty line to separate functions for clarity.
+## Maintain a single empty line to separate functions for clarity.
 ```
 // Function A.
 function calculateSum(a, b) {
@@ -145,7 +142,7 @@ function calculateProduct(a, b) {
     return a * b;
 }
 ```
-## 5. Ensure thorough documentation with extensive comments in the code
+## Ensure thorough documentation with extensive comments in the code
 ```
 // Finds and returns the largest number in an array.
 function findLargestNumber(numbers) {
@@ -170,7 +167,7 @@ function findLargestNumber(numbers) {
 const exampleArray = [3, 21, 12, 9, 30, 4];
 console.log(findLargestNumber(exampleArray)); // Outputs: 30
 ```
-## 6. Comment format: Utilize the // format for comments
+## Comment format: Utilize the // format for comments
 ```
 Correct example:
 // Calculate the area.
@@ -183,8 +180,31 @@ Incorrect example:
 //Calculate the area
 // Calculate the area
 ```
+## Variable declarations and Querying elements ect should be placed at the beginning of a function or script.
+```
+function setupUserInterface() {
+    // Declare variables at the top of the function, including those for querying DOM elements
+    var userInfoDisplay, userStatusIndicator, userPermissionsList;
+    var userIdInput;
 
+    // Querying elements from the DOM
+    userInfoDisplay = document.getElementById('userInfoDisplay');
+    userStatusIndicator = document.getElementById('userStatusIndicator');
+    userPermissionsList = document.getElementById('userPermissionsList');
+    userIdInput = document.getElementById('userIdInput');
 
+    // Rest of the function logic, potentially involving interaction with these elements
+    userIdInput.addEventListener('change', function() {
+        var userId = this.value;
+        updateInterfaceWithUserData(userId);
+    });
+}
 
+function updateInterfaceWithUserData(userId) {
+    // Function to update interface elements based on user data
+    // ...
+}
 
-
+// Example of calling the function
+setupUserInterface();
+```
