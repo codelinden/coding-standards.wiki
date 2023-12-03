@@ -56,12 +56,13 @@ const text = alert("Hello World");
 ```
 const element = document.getElementById("myElement");
 if (element) {
-  // Safely access the element's properties or methods here
-  const text = element.textContent;
+    // Safely access the element's properties or methods here.
+    const text = element.textContent;
 } else {
-  // Handle the case where the element doesn't exist
-  console.log("myElement does not exist.");
+    // Handle the case where the element doesn't exist.
+    console.log("myElement does not exist.");
 }
+
 ```
 ## Minimize the occurrence of timeouts and, wherever feasible, implement or utilize event listeners.
 ```
@@ -175,6 +176,7 @@ Correct example:
 Incorrect example:
 // calculate the area.
 // CALCUALTE AREA
+/* Calculate the area */
 /* calculate the area */
 //Calculate the area.
 //Calculate the area
