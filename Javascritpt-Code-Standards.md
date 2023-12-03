@@ -6,6 +6,7 @@
 5. Minimize the occurrence of timeouts and, wherever feasible, implement or utilize event listeners. [Example](https://github.com/codelinden/coding-standards/wiki/Javascritpt-Code-Standards#2-minimize-the-occurrence-of-timeouts-and-wherever-feasible-implement-or-utilize-event-listeners)
 6. In JavaScript functions, use the args parameter as an array when it's relevant to your code. By defining a function with function abc(args) {}, you can utilize args as an array to handle multiple inputs effectively. [Example](https://github.com/codelinden/coding-standards/wiki/Javascritpt-Code-Standards#3-use-the-args-parameter-as-an-array)
 7. Ensure variables, constants and function names are written in camelCase, and they must be both descriptive and succinct. Asking chatGPT for these names is recommended. [Example](https://github.com/codelinden/coding-standards/wiki/Javascritpt-Code-Standards#4-ensure-variables-constants-and-function-names-are-written-in-camelcase-and-they-must-be-both-descriptive-and-succinct)
+8. Maintain a single empty line to separate functions for clarity.
 
 # Javascritpt Code Standards
 
@@ -121,5 +122,20 @@ function toggleLoginButtonVisibility(elementId) {}
 function show_hideLoginButton_onClick(elementId) {
 
 ```
-## 3. Minimize the occurrence of timeouts and, wherever feasible, implement or utilize event listeners.
+// Function A
+## 5. Maintain a single empty line to separate functions for clarity.
+```
+function calculateSum(a, b) {
+    return a + b;
+}
 
+// Function B
+function calculateDifference(a, b) {
+    return a - b;
+}
+
+// Function c
+function calculateProduct(a, b) {
+    return a * b;
+}
+```
