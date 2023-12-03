@@ -34,7 +34,7 @@ If they are commented out, they will be removed from the minified file.
 Console logs must follow this format:
 ```
 data = "abc123";
-console.log('-> Debug flag', ['data = ' + data,	'filename.js = ' + 'filename.js', 'reference_code = ' + 'ff7sjr3']);
+console.log('-> Debug flag', ['data = ' + data,	'filename.js = ' + 'filename.js', 'reference_code = ' + 'm<Q3J1n!']);
 ```
 Explanation:
 
@@ -46,6 +46,10 @@ Explanation:
 
 'reference_code = ' + 'ff7sjr3': A unique reference code to locate the log in the file. This code must be obtained from [https://wintelguy.com/passgen.pl](https://wintelguy.com/passgen.pl). The uniqueness of this code is exceptionally high.
 
+```
+### Use Debugging Console Logs
+Prefer console logs over alerts; never use alert.
+```
 ### Minimize the occurrence of timeouts and, wherever feasible, implement or utilize event listeners.
 ```
 // Register the event listener for the 'doXyz' event.
