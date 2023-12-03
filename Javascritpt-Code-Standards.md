@@ -38,13 +38,13 @@ console.log('-> Debug flag', ['data = ' + data,	'filename.js = ' + 'filename.js'
 ```
 Explanation:
 
-'-> Debug flag': This serves as a unique identifier to indicate it's your debug log.
+'-> Debug flag': This must be unique and descriptive and serves as a unique identifier to indicate it's your debug log.
 
 'data = ' + data: Displays the value of the data variable.
 
 'filename.js = ' + 'filename.js': Represents the filename path for easy identification.
 
-'reference_code = ' + 'ff7sjr3': Shows the reference code to locate the log in the file.
+'reference_code = ' + 'ff7sjr3': Shows a unique reference code to locate the log in the file.
 
 ### Minimize the occurrence of timeouts and, wherever feasible, implement or utilize event listeners.
 ```
