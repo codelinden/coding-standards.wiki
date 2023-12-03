@@ -4,10 +4,10 @@ To ensure consistent code quality throughout our site, we must adhere to these c
 Replace each instance of '{string}' with "{string}". 
 
 ```
-// Incorrect: This example does not replace '{string}' with "{string}"
+// Incorrect format
 let text = 'This is a string example';
 
-// Correct: Replaces all instances of '{string}' with "{string}"
+// Correct format
 let text = "This is a string example";
 ```
 
@@ -15,9 +15,9 @@ let text = "This is a string example";
 Replace ( ' ' ) with (''), ensuring there is no space between the quotes and parentheses.
 
 ```
-// Incorrect: This example does not replace '{string}' with "{string}"
+// Incorrect format
 const text = alert( "Hello World" );
 
-// Correct: Replaces all instances of '{string}' with "{string}"
+// Correct format
 const text = alert("Hello World");
 ```
