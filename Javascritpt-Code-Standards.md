@@ -2,7 +2,7 @@
 1. Do not use jQuery. Always use vanilla JavaScript.
 2. Do not implement any third-party / vendor scripts or styles without CTO approval.
 3. Do not use import and export without CTO approval. We employ a monolithic file structure where all utility functions and code pertinent to a specific module or component reside in a single JavaScript file. This practice is geared towards streamlining codebase management and optimizing page load performance by reducing superfluous script file downloads. Additionally, it simplifies the debugging and editing process, as there are fewer individual files to work with in our codebase.
-4. Always check for the existence of an element before querying it to prevent undefined errors. Example.
+4. Always check for the existence of an element before querying it to prevent undefined errors. [Example](https://github.com/codelinden/coding-standards/wiki/Javascritpt-Code-Standards#1-always-check-for-the-existence-of-an-element-before-querying-it-to-prevent-undefined-errors)
 
 # Javascritpt Code Standards
 
