@@ -10,7 +10,7 @@ var element3 = document.getElementById('randomId3'); // Accesses the element wit
 
 ### Javascript: Truncated.
 ```
-// Check if userConfig exists and userConfig.locale is valid; otherwise, set locale to "en_US"
+// Check if userConfig exists and userConfig.locale is valid; otherwise, set locale to "en_US".
 const locale = userConfig && userConfig.locale ? userConfig.locale : "en_US";
 ```
 
@@ -21,21 +21,21 @@ const locale = userConfig && userConfig.locale ? userConfig.locale : "en_US";
 
 ### Javascript: API / JSON
 ```
-// Fetch request to the API
+// Fetch request to the API.
 
-// Check if the response is ok
+// Check if the response is ok.
 
-// Parse the JSON response
+// Parse the JSON response.
 
-// Parse the JSON response
+// Parse the JSON response.
 ```
 
 ### Javascript: Misc.
 ```
-// Handle any errors that occur during loading
+// Handle any errors that occur during loading.
 element.onerror = function () {}
 
-// Set the properties of the element
+// Set the properties of the element.
 if (elementType === "script") {
     element.src = url;
     element.type = "text/javascript";
