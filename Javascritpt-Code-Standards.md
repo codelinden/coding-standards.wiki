@@ -8,7 +8,11 @@
 7. Ensure variables, constants and function names are written in camelCase, and they must be both descriptive and succinct. Asking chatGPT for these names is recommended. [Example](https://github.com/codelinden/coding-standards/wiki/Javascritpt-Code-Standards#4-ensure-variables-constants-and-function-names-are-written-in-camelcase-and-they-must-be-both-descriptive-and-succinct)
 8. Maintain a single empty line to separate functions for clarity. [Example](https://github.com/codelinden/coding-standards/wiki/Javascritpt-Code-Standards)
 9. Ensure thorough documentation with extensive comments in the code. [Example](https://github.com/codelinden/coding-standards/wiki/Javascritpt-Code-Standards#5-maintain-a-single-empty-line-to-separate-functions-for-clarity)
-10. Comment format: Utilize the // format for comments, ensuring there is a space immediately following // . Comments should be lowercase letter, except the first word, which should be capitalized, and they must conclude with a full stop.
+10. Comment format: Utilize the // format for comments, ensuring there is a space immediately following // . Comments should be lowercase letter, except the first word, which should be capitalized, and they must conclude with a full stop.[Example](https://github.com/codelinden/coding-standards/wiki/Javascritpt-Code-Standards#6-comment-format-utilize-the--format-for-comments)
+11. API Keys can never be exposed to the front end, first discuss with CTO before any testing or beta integration. Organisation currently uses pre signed URL's or Secrets Manager.
+12. Indent using tabs and not spaces. User '[https://prettier.io/playground/](https://prettier.io/playground/)' and select tab width 4. --tab-width 
+4
+
 
 
 # Javascritpt Code Standards
@@ -178,11 +182,6 @@ Incorrect example:
 //Calculate the area.
 //Calculate the area
 // Calculate the area
-
-
-
-
-
 ```
 
 
