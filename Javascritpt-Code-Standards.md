@@ -1,17 +1,44 @@
-# Javascritpt Code Rules
-1. Do not use jQuery. Always use vanilla JavaScript.
-2. Do not implement any third-party / vendor scripts or styles without CTO approval.
-3. Do not use import and export without CTO approval. We employ a monolithic file structure where all utility functions and code pertinent to a specific module or component reside in a single JavaScript file. This practice is geared towards streamlining codebase management and optimizing page load performance by reducing superfluous script file downloads. Additionally, it simplifies the debugging and editing process, as there are fewer individual files to work with in our codebase.
-4. Always check for the existence of an element before querying it to prevent undefined errors. [Example](#1-always-check-for-the-existence-of-an-element-before-querying-it-to-prevent-undefined-errors)
-5. Minimize the occurrence of timeouts and, wherever feasible, implement or utilize event listeners. [Example](#2-minimize-the-occurrence-of-timeouts-and-wherever-feasible-implement-or-utilize-event-listeners)
-6. In JavaScript functions, use the args parameter as an array when it's relevant to your code. By defining a function with function abc(args) {}, you can utilize args as an array to handle multiple inputs effectively. [Example](#3-use-the-args-parameter-as-an-array)
-7. Ensure variables, constants and function names are written in camelCase, and they must be both descriptive and succinct. Asking chatGPT for these names is recommended. [Example](#4-ensure-variables-constants-and-function-names-are-written-in-camelcase-and-they-must-be-both-descriptive-and-succinct)
-8. Maintain a single empty line to separate functions for clarity. [Example]()
-9. Ensure thorough documentation with extensive comments in the code. [Example](#5-maintain-a-single-empty-line-to-separate-functions-for-clarity)
-10. Comment format: Utilize the // format for comments, ensuring there is a space immediately following // . Comments should be lowercase letter, except the first word, which should be capitalized, and they must conclude with a full stop.
-11. Ensure comments are both succinct and adequately descriptive. [Examples](https://github.com/codelinden/coding-standards/wiki/Comment-examples)
-12. Variable declarations and querying elements should be placed at the beginning of a function or script. [Examples](https://github.com/codelinden/coding-standards/wiki/Comment-examples)
-13. Always omit spaces between parentheses, brackets, and braces, such as in '(', '{', and '['." [Examples](https://github.com/codelinden/coding-standards/wiki/Comment-examples)
+# Javascritpt Code Rules and Formatting
+## 1. Do not use jQuery. Always use vanilla JavaScript.
+## 2. Do not implement any third-party / vendor scripts or styles without CTO approval.
+## 3. Do not use import and export without CTO approval. We employ a monolithic file structure where all utility functions and code pertinent to a specific module or component reside in a single JavaScript file. This practice is geared towards streamlining codebase management and optimizing page load performance by reducing superfluous script file downloads. Additionally, it simplifies the debugging and editing process, as there are fewer individual files to work with in our codebase.
+## 4. Always check for the existence of an element before querying it to prevent undefined errors. [Example](#1-always-check-for-the-existence-of-an-element-before-querying-it-to-prevent-undefined-errors)
+```
+const element = document.getElementById("myElement");
+if (element) {
+    // Safely access the element's properties or methods here.
+    const text = element.textContent;
+} else {
+    // Handle the case where the element doesn't exist.
+    console.log("myElement does not exist.");
+}
+
+```
+## 5. Minimize the occurrence of timeouts and, wherever feasible, implement or utilize event listeners. [Example](#2-minimize-the-occurrence-of-timeouts-and-wherever-feasible-implement-or-utilize-event-listeners)
+## 6. In JavaScript functions, use the args parameter as an array when it's relevant to your code. By defining a function with function abc(args) {}, you can utilize args as an array to handle multiple inputs effectively. [Example](#3-use-the-args-parameter-as-an-array)
+## 7. Ensure variables, constants and function names are written in camelCase, and they must be both descriptive and succinct. Asking chatGPT for these names is recommended. [Example](#4-ensure-variables-constants-and-function-names-are-written-in-camelcase-and-they-must-be-both-descriptive-and-succinct)
+## 8. Maintain a single empty line to separate functions for clarity. [Example]()
+## 9. Ensure thorough documentation with extensive comments in the code. [Example](#5-maintain-a-single-empty-line-to-separate-functions-for-clarity)
+## 10. Comment format: Utilize the // format for comments, ensuring there is a space immediately following // . Comments should be lowercase letter, except the first word, which should be capitalized, and they must conclude with a full stop.
+## 11. Ensure comments are both succinct and adequately descriptive. [Examples](https://github.com/codelinden/coding-standards/wiki/Comment-examples)
+## 12. Variable declarations and querying elements should be placed at the beginning of a function or script. [Examples](https://github.com/codelinden/coding-standards/wiki/Comment-examples)
+## 13. Always omit spaces between parentheses, brackets, and braces, such as in '(', '{', and '['." [Examples](https://github.com/codelinden/coding-standards/wiki/Comment-examples)
+## Use Double Quotes
+Replace each instance of '{string}' with "{string}". 
+
+```
+// Incorrect format
+let text = 'This is a string example';
+
+// Correct format
+let text = "This is a string example";
+```
+
+
+
+
+
+
 
 
 # Javascritpt Code Standards
@@ -55,17 +82,7 @@ const text = alert("Hello World");
 
 ## Always check for the existence of an element before querying it to prevent undefined errors.
 
-```
-const element = document.getElementById("myElement");
-if (element) {
-    // Safely access the element's properties or methods here.
-    const text = element.textContent;
-} else {
-    // Handle the case where the element doesn't exist.
-    console.log("myElement does not exist.");
-}
 
-```
 ## Minimize the occurrence of timeouts and, wherever feasible, implement or utilize event listeners.
 ```
 // Register the event listener for the 'doXyz' event.
