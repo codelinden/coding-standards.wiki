@@ -6,8 +6,8 @@ Replace each instance of '{string}' with "{string}".
 For example:
 ```
 // Incorrect: This example does not replace '{string}' with "{string}"
-let text = 'This is a string example';`
+let text = 'This is a string example';
 
 Correct usage:
-`// Correct: Replaces all instances of '{string}' with "{string}"
+// Correct: Replaces all instances of '{string}' with "{string}"
 let text = "This is a string example";`
