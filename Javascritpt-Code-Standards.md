@@ -7,8 +7,9 @@
 6. In JavaScript functions, use the args parameter as an array when it's relevant to your code. By defining a function with function abc(args) {}, you can utilize args as an array to handle multiple inputs effectively. [Example](https://github.com/codelinden/coding-standards/wiki/Javascritpt-Code-Standards#3-use-the-args-parameter-as-an-array)
 7. Ensure variables, constants and function names are written in camelCase, and they must be both descriptive and succinct. Asking chatGPT for these names is recommended. [Example](https://github.com/codelinden/coding-standards/wiki/Javascritpt-Code-Standards#4-ensure-variables-constants-and-function-names-are-written-in-camelcase-and-they-must-be-both-descriptive-and-succinct)
 8. Maintain a single empty line to separate functions for clarity. [Example](https://github.com/codelinden/coding-standards/wiki/Javascritpt-Code-Standards)
-9. Ensure thorough documentation with extensive comments in the code. [Example](https://github.com/codelinden/coding-standards/wiki/Javascritpt-Code-Standards)
-10.
+9. Ensure thorough documentation with extensive comments in the code. [Example](https://github.com/codelinden/coding-standards/wiki/Javascritpt-Code-Standards#5-maintain-a-single-empty-line-to-separate-functions-for-clarity)
+10. Comment format: Utilize the // format for comments, ensuring there is a space immediately following // . Comments should be lowercase letter, except the first word, which should be capitalized, and they must conclude with a full stop.
+
 
 # Javascritpt Code Standards
 
@@ -62,10 +63,6 @@ if (element) {
 }
 ```
 ## 2. Minimize the occurrence of timeouts and, wherever feasible, implement or utilize event listeners.
-&&
-## 5. Ensure thorough documentation with extensive comments in the code
-
-
 ```
 // Register the event listener for the 'doXyz' event.
 document.addEventListener("doXyz", function(e) {
@@ -144,33 +141,51 @@ function calculateProduct(a, b) {
     return a * b;
 }
 ```
-
-
-
-
 ## 5. Ensure thorough documentation with extensive comments in the code
 ```
 // Finds and returns the largest number in an array.
 function findLargestNumber(numbers) {
-    // Initialize a variable to hold the largest number
-    // Initially set to the first element of the array
+    // Initialize a variable to hold the largest number.
+    // Initially set to the first element of the array.
     let largest = numbers[0];
 
     // Loop through each number in the array
     for (let i = 1; i < numbers.length; i++) {
-        // Compare each number with the current largest number
+        // Compare each number with the current largest number.
         if (numbers[i] > largest) {
-            // Update 'largest' if a larger number is found
+            // Update 'largest' if a larger number is found.
             largest = numbers[i];
         }
     }
 
-    // Return the largest number found
+    // Return the largest number found.
     return largest;
 }
 
-// Example usage of the function
+// Example usage of the function.
 const exampleArray = [3, 21, 12, 9, 30, 4];
 console.log(findLargestNumber(exampleArray)); // Outputs: 30
+```
+## 6. Comment format: Utilize the // format for comments
+```
+Correct example:
+// Calculate the area.
+
+Incorrect example:
+// calculate the area.
+// CALCUALTE AREA
+/* calculate the area */
+//Calculate the area.
+//Calculate the area
+// Calculate the area
+
+
+
+
 
 ```
+
+
+
+
+
