@@ -1,3 +1,11 @@
+# Javascritpt Code Rules
+1. Do not use jQuery. Always use vanilla JavaScript.
+2. Do not implement any third-party / vendor scripts or styles without CTO approval.
+3. Do not use import and export without CTO approval. We employ a monolithic file structure where all utility functions and code pertinent to a specific module or component reside in a single JavaScript file. This practice is geared towards streamlining codebase management and optimizing page load performance by reducing superfluous script file downloads. Additionally, it simplifies the debugging and editing process, as there are fewer individual files to work with in our codebase.
+4. Always check for the existence of an element before querying it to prevent undefined errors. Example.
+
+# Javascritpt Code Standards
+
 To ensure consistent code quality throughout our site, we must adhere to these coding standards.
 
 ## 1. Use Double Quotes
@@ -20,4 +28,30 @@ const text = alert( "Hello World" );
 
 // Correct format
 const text = alert("Hello World");
+```
+
+
+
+
+
+
+
+
+
+
+
+
+# Code Examples
+
+## 1. Always check for the existence of an element before querying it to prevent undefined errors.
+
+```
+const element = document.getElementById("myElement");
+if (element) {
+  // Safely access the element's properties or methods here
+  const text = element.textContent;
+} else {
+  // Handle the case where the element doesn't exist
+  console.log("myElement does not exist.");
+}
 ```
