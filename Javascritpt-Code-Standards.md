@@ -11,7 +11,7 @@ let text = 'This is a string example';
 let text = "This is a string example";
 ```
 
-## 1. No space between the quotes and parentheses.
+## 2. No space between the quotes and parentheses.
 Replace ( ' ' ) with (''), ensuring there is no space between the quotes and parentheses.
 
 ```
