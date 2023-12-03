@@ -4,11 +4,9 @@ To ensure consistent code quality throughout our site, we must adhere to these c
 Replace each instance of '{string}' with "{string}". 
 
 For example:
-Incorrect usage:
-`// Incorrect: This example does not replace '{string}' with "{string}"`
-
-`let text = 'This is a string example';`
+`// Incorrect: This example does not replace '{string}' with "{string}"
+let text = 'This is a string example';`
 
 Correct usage:
-// Correct: Replaces all instances of '{string}' with "{string}"
-`let text = "This is a string example';`
+`// Correct: Replaces all instances of '{string}' with "{string}"
+let text = "This is a string example";`
