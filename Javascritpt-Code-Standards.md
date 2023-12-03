@@ -126,7 +126,8 @@ function findLargestNumber(numbers) {
 const exampleArray = [3, 21, 12, 9, 30, 4];
 console.log(findLargestNumber(exampleArray)); // Outputs: 30
 ```
-### Comment format: Utilize the // format for comments, ensuring there is a space immediately following // . Comments should be lowercase letter, except the first word, which should be capitalized, and they must conclude with a full stop.
+### Comment format: Utilize the // format for comments. Capitalized. Conclude with a full stop.
+Esure there is a space immediately following // . Comments should be lowercase letter, except the first word, which should be capitalized, and they must conclude with a full stop.
 ```
 Correct example:
 // Calculate the area.
@@ -184,15 +185,6 @@ const text = alert("Hello World");
 if (width > 0 && height > 0) {}
 isAssetAlreadyAdded(url)
 stripVersion(element.getAttribute(elementType === "script" ? "src" : "href"))
-```
-### Use Double Quotes
-Replace each instance of '{string}' with "{string}". 
-```
-// Incorrect format
-let text = 'This is a string example';
-
-// Correct format
-let text = "This is a string example";
 ```
 ### Use Double Quotes
 Replace each instance of '{string}' with "{string}". 
