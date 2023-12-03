@@ -106,7 +106,7 @@ var userDetails = {
 // Call the function with the userDetails object
 exampleFunction(userDetails);
 ```
-## 4. Minimize the occurrence of timeouts and, wherever feasible, implement or utilize event listeners.
+## 4. Ensure variables, constants and function names are written in camelCase, and they must be both descriptive and succinct.
 ```
 // Correct
 const maxLoginAttempts = 3;
