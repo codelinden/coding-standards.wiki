@@ -10,6 +10,7 @@ let text = 'This is a string example';
 
 Correct usage:
 // Correct: Replaces all instances of '{string}' with "{string}"
-let text = "This is a string example";```
+let text = "This is a string example";
+```
 
 m,jlj
