@@ -2,9 +2,14 @@
 To ensure consistent code quality throughout our site, we must adhere to these coding standards, formatting and rules.
 
 ### Do not use jQuery. Always use vanilla JavaScript.
+Utilizing vanilla JavaScript minimizes dependencies and file counts by eliminating the need for additional libraries or frameworks.
+
 ### Do not implement any third-party / vendor scripts or styles without CTO approval.
+Requiring CTO approval for incorporating third-party scripts and styles is a strategic approach that enhances security by preventing potential vulnerabilities from external sources. It also ensures compatibility and performance standards are met, avoiding conflicts with existing code. Additionally, this policy helps manage legal and licensing implications, maintaining a clean and efficient codebase, and aligning external code integrations with the organization's technical and security guidelines.
+
 ### Do not use import and export without CTO approval.
 We employ a monolithic file structure where all utility functions and code pertinent to a specific module or component reside in a single JavaScript file. This practice is geared towards streamlining codebase management and optimizing page load performance by reducing superfluous script file downloads. Additionally, it simplifies the debugging and editing process, as there are fewer individual files to work with in our codebase.
+
 ### Always check for the existence of an element before querying it to prevent undefined errors.
 ```
 const element = document.getElementById("myElement");
@@ -143,7 +148,6 @@ Incorrect example:
 ### Ensure comments are both succinct and adequately descriptive. 
 [Examples](https://github.com/codelinden/coding-standards/wiki/Comment-examples)
 
-
 ### Variable declarations and querying elements should be placed at the beginning of a function or script. 
 ```
 function setupUserInterface() {
@@ -172,7 +176,6 @@ function updateInterfaceWithUserData(userId) {
 // Example of calling the function.
 setupUserInterface();
 ```
-
 ### Always omit spaces between parentheses, brackets, and braces, such as in '(', '{', and '['." 
 ```
 // Incorrect.
@@ -190,7 +193,6 @@ stripVersion(element.getAttribute(elementType === "script" ? "src" : "href"))
 
 ### Use Double Quotes
 Replace each instance of '{string}' with "{string}". 
-
 ```
 // Incorrect format
 let text = 'This is a string example';
@@ -198,9 +200,8 @@ let text = 'This is a string example';
 // Correct format
 let text = "This is a string example";
 ```
-## 1. Use Double Quotes
+### Use Double Quotes
 Replace each instance of '{string}' with "{string}". 
-
 ```
 // Incorrect format
 let text = 'This is a string example';
@@ -209,9 +210,8 @@ let text = 'This is a string example';
 let text = "This is a string example";
 ```
 
-## 2. No space between the quotes and parentheses.
+### No space between the quotes and parentheses.
 Replace ( ' ' ) with (''), ensuring there is no space between the quotes and parentheses.
-
 ```
 // Incorrect format
 const text = alert( "Hello World" );
@@ -219,3 +219,6 @@ const text = alert( "Hello World" );
 // Correct format
 const text = alert("Hello World");
 ```
+
+### "Always terminate lines with a semicolon ';'
+To avoid conflicts during code minification and to maintain clarity for developers who may not be familiar with best practices that allow for its omission.
