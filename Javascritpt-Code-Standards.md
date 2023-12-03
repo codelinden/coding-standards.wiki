@@ -6,6 +6,7 @@ Replace each instance of '{string}' with "{string}".
 For example:
 Incorrect usage:
 `// Incorrect: This example does not replace '{string}' with "{string}"`
+
 `let text = 'This is a string example';`
 
 Correct usage:
