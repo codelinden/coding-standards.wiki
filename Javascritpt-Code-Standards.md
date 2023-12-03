@@ -23,7 +23,13 @@ if (element) {
 ```
 ### Use Debugging Console Logs
 
-Insert the console.log statements where needed during debugging. Keep the format intact for consistency. Once debugging is completed, comment out the console.log statements to retain them for future reference. If they are commented out, they will be removed from the minified file.
+Insert the console.log statements where needed during debugging. 
+
+Keep the format intact for consistency. 
+
+Once debugging is completed, comment out the console.log statements to retain them for future reference. 
+
+If they are commented out, they will be removed from the minified file.
 
 Console logs must follow this format:
 ```
@@ -31,9 +37,13 @@ data = "abc123";
 console.log('-> Debug flag', ['data = ' + data,	'filename.js = ' + 'filename.js', 'reference_code = ' + 'ff7sjr3']);
 ```
 Explanation:
+
 '-> Debug flag': This serves as a unique identifier to indicate it's your debug log.
+
 'data = ' + data: Displays the value of the data variable.
+
 'filename.js = ' + 'filename.js': Represents the filename path for easy identification.
+
 'reference_code = ' + 'ff7sjr3': Shows the reference code to locate the log in the file.
 
 ### Minimize the occurrence of timeouts and, wherever feasible, implement or utilize event listeners.
