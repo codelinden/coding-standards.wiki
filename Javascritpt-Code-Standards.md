@@ -6,8 +6,9 @@
 5. Minimize the occurrence of timeouts and, wherever feasible, implement or utilize event listeners. [Example](https://github.com/codelinden/coding-standards/wiki/Javascritpt-Code-Standards#2-minimize-the-occurrence-of-timeouts-and-wherever-feasible-implement-or-utilize-event-listeners)
 6. In JavaScript functions, use the args parameter as an array when it's relevant to your code. By defining a function with function abc(args) {}, you can utilize args as an array to handle multiple inputs effectively. [Example](https://github.com/codelinden/coding-standards/wiki/Javascritpt-Code-Standards#3-use-the-args-parameter-as-an-array)
 7. Ensure variables, constants and function names are written in camelCase, and they must be both descriptive and succinct. Asking chatGPT for these names is recommended. [Example](https://github.com/codelinden/coding-standards/wiki/Javascritpt-Code-Standards#4-ensure-variables-constants-and-function-names-are-written-in-camelcase-and-they-must-be-both-descriptive-and-succinct)
-8. Maintain a single empty line to separate functions for clarity. [Example](https://github.com/codelinden/coding-standards/wiki/Javascritpt-Code-Standards#4-ensure-variables-constants-and-function-names-are-written-in-camelcase-and-they-must-be-both-descriptive-and-succinct)
-
+8. Maintain a single empty line to separate functions for clarity. [Example](https://github.com/codelinden/coding-standards/wiki/Javascritpt-Code-Standards)
+9. Ensure thorough documentation with extensive comments in the code. [Example](https://github.com/codelinden/coding-standards/wiki/Javascritpt-Code-Standards)
+10.
 
 # Javascritpt Code Standards
 
@@ -61,82 +62,115 @@ if (element) {
 }
 ```
 ## 2. Minimize the occurrence of timeouts and, wherever feasible, implement or utilize event listeners.
+&&
+## 5. Ensure thorough documentation with extensive comments in the code
+
 
 ```
-// Register the event listener for the 'doXyz' event
+// Register the event listener for the 'doXyz' event.
 document.addEventListener("doXyz", function(e) {
     console.log("Popup opened event detected!");
 
-    // Additional logic when the event is triggered
+    // Additional logic when the event is triggered.
     if (e.detail && e.detail.message) {
         console.log("Message from event:", e.detail.message);
     }
 });
 
-// Create a function to dispatch the "doXyz" event
+// Create a function to dispatch the "doXyz" event.
 function triggerDoXyzEvent() {
-    // Create a new event with some custom data
+    // Create a new event with some custom data.
     var event = new CustomEvent("doXyz", {
         detail: {
             message: "This is a custom message for the doXyz event."
         }
     });
 
-    // Dispatch the event on the document
+    // Dispatch the event on the document.
     document.dispatchEvent(event);
 }
 
-// Trigger the event
+// Trigger the event.
 triggerDoXyzEvent();
 ```
 ## 3. Use the args parameter as an array.
 ```
-// Create a function using args
+// Create a function using args.
 function exampleFunction(args) {
     console.log('User Name:', args.userName);
     console.log('User Age:', args.userAge);
     console.log('User Email:', args.userEmail);
 }
 
-// Create an object with user details
+// Create an object with user details.
 var userDetails = {
     userName: 'Alice',
     userAge: 30,
     userEmail: 'alice@example.com'
 };
 
-// Call the function with the userDetails object
+// Call the function with the userDetails object.
 exampleFunction(userDetails);
 ```
 ## 4. Ensure variables, constants and function names are written in camelCase, and they must be both descriptive and succinct.
 ```
-// Correct
+// Correct.
 const maxLoginAttempts = 3;
 
-// Incorrect
+// Incorrect.
 const total_allowed_times_to_login = 3;
 
-// Correct
+// Correct.
 function toggleLoginButtonVisibility(elementId) {}
 
-// Incorrect
+// Incorrect.
 function show_hideLoginButton_onClick(elementId) {
 
 ```
-// Function A
 ## 5. Maintain a single empty line to separate functions for clarity.
 ```
+// Function A.
 function calculateSum(a, b) {
     return a + b;
 }
 
-// Function B
+// Function B.
 function calculateDifference(a, b) {
     return a - b;
 }
 
-// Function c
+// Function C.
 function calculateProduct(a, b) {
     return a * b;
 }
+```
+
+
+
+
+## 5. Ensure thorough documentation with extensive comments in the code
+```
+// Finds and returns the largest number in an array.
+function findLargestNumber(numbers) {
+    // Initialize a variable to hold the largest number
+    // Initially set to the first element of the array
+    let largest = numbers[0];
+
+    // Loop through each number in the array
+    for (let i = 1; i < numbers.length; i++) {
+        // Compare each number with the current largest number
+        if (numbers[i] > largest) {
+            // Update 'largest' if a larger number is found
+            largest = numbers[i];
+        }
+    }
+
+    // Return the largest number found
+    return largest;
+}
+
+// Example usage of the function
+const exampleArray = [3, 21, 12, 9, 30, 4];
+console.log(findLargestNumber(exampleArray)); // Outputs: 30
+
 ```
