@@ -20,7 +20,6 @@ if (element) {
     // Handle the case where the element doesn't exist.
     console.log("myElement does not exist.");
 }
-
 ```
 ### Minimize the occurrence of timeouts and, wherever feasible, implement or utilize event listeners.
 ```
@@ -52,7 +51,6 @@ triggerDoXyzEvent();
 ```
 ### In JavaScript functions, use the args parameter as an array when it's relevant to your code. 
 By defining a function with function abc(args) {}, you can utilize args as an array to handle multiple inputs effectively.
-
 ```
 // Create a function using args.
 function exampleFunction(args) {
@@ -71,7 +69,6 @@ var userDetails = {
 // Call the function with the userDetails object.
 exampleFunction(userDetails);
 ```
-
 ### Ensure variables, constants and function names are written in camelCase, and they must be both descriptive and succinct. 
 Asking chatGPT for these names is recommended. 
 ```
@@ -86,9 +83,7 @@ function toggleLoginButtonVisibility(elementId) {}
 
 // Incorrect.
 function show_hideLoginButton_onClick(elementId) {
-
 ```
-
 ### Maintain a single empty line to separate functions for clarity. 
 ```
 // Function A.
@@ -190,7 +185,6 @@ if (width > 0 && height > 0) {}
 isAssetAlreadyAdded(url)
 stripVersion(element.getAttribute(elementType === "script" ? "src" : "href"))
 ```
-
 ### Use Double Quotes
 Replace each instance of '{string}' with "{string}". 
 ```
@@ -203,22 +197,27 @@ let text = "This is a string example";
 ### Use Double Quotes
 Replace each instance of '{string}' with "{string}". 
 ```
-// Incorrect format
+// Incorrect format.
 let text = 'This is a string example';
 
-// Correct format
+// Correct format.
 let text = "This is a string example";
 ```
-
 ### No space between the quotes and parentheses.
 Replace ( ' ' ) with (''), ensuring there is no space between the quotes and parentheses.
 ```
-// Incorrect format
+// Incorrect format.
 const text = alert( "Hello World" );
 
-// Correct format
+// Correct format.
 const text = alert("Hello World");
 ```
-
 ### "Always terminate lines with a semicolon ';'
 To avoid conflicts during code minification and to maintain clarity for developers who may not be familiar with best practices that allow for its omission.
+```
+// Incorrect format.
+const text = alert("Hello World")
+
+// Correct format.
+const text = alert("Hello World");
+```
