@@ -10,7 +10,7 @@
 9. Ensure thorough documentation with extensive comments in the code. [Example](https://github.com/codelinden/coding-standards/wiki/Javascritpt-Code-Standards#5-maintain-a-single-empty-line-to-separate-functions-for-clarity)
 10. Comment format: Utilize the // format for comments, ensuring there is a space immediately following // . Comments should be lowercase letter, except the first word, which should be capitalized, and they must conclude with a full stop.
 11. Ensure comments are both succinct and adequately descriptive. [Examples](https://github.com/codelinden/coding-standards/wiki/Comment-examples)
-12. Variable declarations and Querying elements ect should be placed at the beginning of a function or script. [Examples](https://github.com/codelinden/coding-standards/wiki/Comment-examples)
+12. Variable declarations and querying elements should be placed at the beginning of a function or script. [Examples](https://github.com/codelinden/coding-standards/wiki/Comment-examples)
 
 # Javascritpt Code Standards
 
@@ -180,20 +180,20 @@ Incorrect example:
 //Calculate the area
 // Calculate the area
 ```
-## Variable declarations and Querying elements ect should be placed at the beginning of a function or script.
+## Variable declarations and querying elements should be placed at the beginning of a function or script.
 ```
 function setupUserInterface() {
-    // Declare variables at the top of the function, including those for querying DOM elements
+    // Declare variables at the top of the function, including those for querying DOM elements.
     var userInfoDisplay, userStatusIndicator, userPermissionsList;
     var userIdInput;
 
-    // Querying elements from the DOM
+    // Querying elements from the DOM.
     userInfoDisplay = document.getElementById('userInfoDisplay');
     userStatusIndicator = document.getElementById('userStatusIndicator');
     userPermissionsList = document.getElementById('userPermissionsList');
     userIdInput = document.getElementById('userIdInput');
 
-    // Rest of the function logic, potentially involving interaction with these elements
+    // Rest of the function logic, potentially involving interaction with these elements.
     userIdInput.addEventListener('change', function() {
         var userId = this.value;
         updateInterfaceWithUserData(userId);
@@ -201,10 +201,10 @@ function setupUserInterface() {
 }
 
 function updateInterfaceWithUserData(userId) {
-    // Function to update interface elements based on user data
+    // Function to update interface elements based on user data.
     // ...
 }
 
-// Example of calling the function
+// Example of calling the function.
 setupUserInterface();
 ```
