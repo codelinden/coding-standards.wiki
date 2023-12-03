@@ -3,7 +3,8 @@
 2. Do not implement any third-party / vendor scripts or styles without CTO approval.
 3. Do not use import and export without CTO approval. We employ a monolithic file structure where all utility functions and code pertinent to a specific module or component reside in a single JavaScript file. This practice is geared towards streamlining codebase management and optimizing page load performance by reducing superfluous script file downloads. Additionally, it simplifies the debugging and editing process, as there are fewer individual files to work with in our codebase.
 4. Always check for the existence of an element before querying it to prevent undefined errors. [Example](https://github.com/codelinden/coding-standards/wiki/Javascritpt-Code-Standards#1-always-check-for-the-existence-of-an-element-before-querying-it-to-prevent-undefined-errors)
-5. Minimize the occurrence of timeouts and, wherever feasible, implement or utilize event listeners. [Example](https://github.com/codelinden/coding-standards/wiki/Javascritpt-Code-Standards#1-always-check-for-the-existence-of-an-element-before-querying-it-to-prevent-undefined-errors)
+5. Minimize the occurrence of timeouts and, wherever feasible, implement or utilize event listeners. [Example](https://github.com/codelinden/coding-standards/wiki/Javascritpt-Code-Standards#2-minimize-the-occurrence-of-timeouts-and-wherever-feasible-implement-or-utilize-event-listeners)
+6. In JavaScript functions, use the args parameter as an array when it's relevant to your code. By defining a function with function abc(args) {}, you can utilize args as an array to handle multiple inputs effectively.
 
 # Javascritpt Code Standards
 
@@ -85,3 +86,25 @@ function triggerDoXyzEvent() {
 // Trigger the event
 triggerDoXyzEvent();
 ```
+## 3. Use the args parameter as an array.
+
+```
+// Create a function using args
+function exampleFunction(args) {
+    console.log('User Name:', args.userName);
+    console.log('User Age:', args.userAge);
+    console.log('User Email:', args.userEmail);
+}
+
+// Usage
+// Create an object with user details
+var userDetails = {
+    userName: 'Alice',
+    userAge: 30,
+    userEmail: 'alice@example.com'
+};
+
+// Call the function with the userDetails object
+exampleFunction(userDetails);
+```
+## 3. Minimize the occurrence of timeouts and, wherever feasible, implement or utilize event listeners.
