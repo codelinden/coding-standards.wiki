@@ -3,6 +3,7 @@
 2. Do not implement any third-party / vendor scripts or styles without CTO approval.
 3. Do not use import and export without CTO approval. We employ a monolithic file structure where all utility functions and code pertinent to a specific module or component reside in a single JavaScript file. This practice is geared towards streamlining codebase management and optimizing page load performance by reducing superfluous script file downloads. Additionally, it simplifies the debugging and editing process, as there are fewer individual files to work with in our codebase.
 4. Always check for the existence of an element before querying it to prevent undefined errors. [Example](https://github.com/codelinden/coding-standards/wiki/Javascritpt-Code-Standards#1-always-check-for-the-existence-of-an-element-before-querying-it-to-prevent-undefined-errors)
+5. Minimize the occurrence of timeouts and, wherever feasible, implement or utilize event listeners. [Example](https://github.com/codelinden/coding-standards/wiki/Javascritpt-Code-Standards#1-always-check-for-the-existence-of-an-element-before-querying-it-to-prevent-undefined-errors)
 
 # Javascritpt Code Standards
 
@@ -54,4 +55,33 @@ if (element) {
   // Handle the case where the element doesn't exist
   console.log("myElement does not exist.");
 }
+```
+## 2. Minimize the occurrence of timeouts and, wherever feasible, implement or utilize event listeners.
+
+```
+// Register the event listener for the 'doXyz' event
+document.addEventListener("doXyz", function(e) {
+    console.log("Popup opened event detected!");
+
+    // Additional logic when the event is triggered
+    if (e.detail && e.detail.message) {
+        console.log("Message from event:", e.detail.message);
+    }
+});
+
+// Create a function to dispatch the "doXyz" event
+function triggerDoXyzEvent() {
+    // Create a new event with some custom data
+    var event = new CustomEvent("doXyz", {
+        detail: {
+            message: "This is a custom message for the doXyz event."
+        }
+    });
+
+    // Dispatch the event on the document
+    document.dispatchEvent(event);
+}
+
+// Trigger the event
+triggerDoXyzEvent();
 ```
