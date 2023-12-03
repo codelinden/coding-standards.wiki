@@ -11,6 +11,8 @@
 10. Comment format: Utilize the // format for comments, ensuring there is a space immediately following // . Comments should be lowercase letter, except the first word, which should be capitalized, and they must conclude with a full stop.
 11. Ensure comments are both succinct and adequately descriptive. [Examples](https://github.com/codelinden/coding-standards/wiki/Comment-examples)
 12. Variable declarations and querying elements should be placed at the beginning of a function or script. [Examples](https://github.com/codelinden/coding-standards/wiki/Comment-examples)
+13. Always omit spaces between parentheses, brackets, and braces, such as in '(', '{', and '['." [Examples](https://github.com/codelinden/coding-standards/wiki/Comment-examples)
+
 
 # Javascritpt Code Standards
 
@@ -209,4 +211,17 @@ function updateInterfaceWithUserData(userId) {
 
 // Example of calling the function.
 setupUserInterface();
+```
+## Always omit spaces between parentheses, brackets, and braces, such as in '(', '{', and '['."
+```
+
+// Incorrect.
+if ( width > 0 && height > 0 ) {}
+isAssetAlreadyAdded( url )
+stripVersion( element.getAttribute( elementType === "script" ? "src" : "href" ) )
+
+// Correct.
+if (width > 0 && height > 0) {}
+isAssetAlreadyAdded(url)
+stripVersion(element.getAttribute(elementType === "script" ? "src" : "href"))
 ```
