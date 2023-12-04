@@ -38,6 +38,8 @@ Console logs must follow this format:
 ```
 data = "abc123";
 console.log('-> Debug flag', ['data = ' + data,	'filename = ' + 'filename.js', 'reference_code = ' + 'm<Q3J1n!']);
+console.log('-> Debug flag', ['data = ' + JSON.stringify({ data }), 'filename = ' + 'filename.js', 'reference_code = ' + 'm<Q3J1n!']);
+
 ```
 Explanation:
 
