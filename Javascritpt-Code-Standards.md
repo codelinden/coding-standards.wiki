@@ -244,3 +244,12 @@ const text = alert("Hello World")
 // Correct format.
 const text = alert("Hello World");
 ```
+### Translate and wrap all relevant strings, including headings
+To enable translation, make sure all applicable strings are wrapped in the translate() function.
+```
+// Incorrect format.
+const text = alert("Hello World")
+
+// Correct format.
+const text = alert("Hello World");
+```
