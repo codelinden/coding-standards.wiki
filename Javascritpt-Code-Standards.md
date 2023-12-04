@@ -37,7 +37,7 @@ If they are commented out, they will be removed from the minified file.
 Console logs must follow this format:
 ```
 data = "abc123";
-console.log('-> Debug flag', ['data = ' + data,	'filename.js = ' + 'filename.js', 'reference_code = ' + 'm<Q3J1n!']);
+console.log('-> Debug flag', ['data = ' + data,	'filename = ' + 'filename.js', 'reference_code = ' + 'm<Q3J1n!']);
 ```
 Explanation:
 
