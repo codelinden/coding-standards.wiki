@@ -7,6 +7,9 @@ Utilizing vanilla JavaScript minimizes dependencies and file counts by eliminati
 ### Do not implement any third-party / vendor scripts or styles without CTO approval.
 Requiring CTO approval for incorporating third-party scripts and styles is a strategic approach that enhances security by preventing potential vulnerabilities from external sources. It also ensures compatibility and performance standards are met, avoiding conflicts with existing code. Additionally, this policy helps manage legal and licensing implications, maintaining a clean and efficient codebase, and aligning external code integrations with the organization's technical and security guidelines.
 
+### Ensure code formatting before submission using Prettier
+Ensure to format your code properly before submission by using Prettier through the provided playground link. [https://prettier.io/playground/](https://prettier.io/playground/)
+
 ### Do not use import and export without CTO approval.
 We employ a monolithic file structure where all utility functions and code pertinent to a specific module or component reside in a single JavaScript file. This practice is geared towards streamlining codebase management and optimizing page load performance by reducing superfluous script file downloads. Additionally, it simplifies the debugging and editing process, as there are fewer individual files to work with in our codebase.
 
