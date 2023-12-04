@@ -1,4 +1,3 @@
-# Javascritpt Code Rules and Formatting
 To ensure consistent code quality throughout our site, we must adhere to these coding standards, formatting and rules.
 
 ### Do not use jQuery. Always use vanilla JavaScript.
