@@ -266,6 +266,9 @@ In order to facilitate translation within your JavaScript code, ensure that ever
 executeTranslation(['class1', 'class2']); // Example with an array of class names
 executeTranslation('single-class'); // Example with a single class name
 ```
+### Use Fetch for Standardization
+Instead of Axios, Ajax, or XMLHttpRequest, we exclusively utilize the Fetch API for standardized, modern, and consistent data fetching across our projects.
+
 ### Add a block comment to the top of the file
 To create a similar comment for a JavaScript file, you should start with a multi-line comment block (enclosed in /** and */), then provide key details such as the file's purpose, version, author, and any dependencies, each on a new line, and use appropriate tags like @fileoverview, @version, @author, and @dependency for clarity and organization.
 ```
@@ -284,4 +287,4 @@ When working with "Utility-first" or "Atomic" CSS, selecting elements using quer
 <!-- Note: elm_QxWbiI is the unique class to identify this element -->
 <div class="elm_QxWbiI link"></div>
 ```
-
+Finally, backup then minify your code and ensure all the tasks are working prefectly in the minified code. To minify your code, visit this link [https://minify-js.com/](https://minify-js.com/). If the minified code breaks, try to establish which part breaks and update the unminified code, then minify again and test. Once confirmed monifed workds seamlessly, restoreto the unminified code and submt for approval stating that you have tested with minified.
