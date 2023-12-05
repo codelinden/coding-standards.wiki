@@ -9,7 +9,8 @@ We leverage the WordPress REST API through a fetch request to access our plugin 
 
 ## Code Structure and Organization
 
-### Dependencies include: the "translate" function, which relies on main.js, the WordPress REST API (PHP code), AWS Translate PHP SDK package, and the Circular PO Editor vendor package.
+### Dependencies 
+Dependencies include: the "translate" function, which relies on main.js, the WordPress REST API (PHP code), AWS Translate PHP SDK package, and the Circular PO Editor vendor package.
 
 ### Front End JavaScript
 The translate() function in the main.js file plays a crucial role in front-end translation. It efficiently handles the asynchronous translation of individual strings, ensuring seamless integration of these translated elements into the DOM, particularly for strings dynamically generated or added through JavaScript.
