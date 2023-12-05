@@ -236,7 +236,7 @@ const text = alert( "Hello World" );
 // Correct format.
 const text = alert("Hello World");
 ```
-### "Always terminate lines with a semicolon ';'
+### Always terminate lines with a semicolon ';'
 To avoid conflicts during code minification and to maintain clarity for developers who may not be familiar with best practices that allow for its omission.
 ```
 // Incorrect format.
@@ -259,6 +259,24 @@ const userID;
 
 // Correct format.
 const chimeUserId;
+```
+### Translate all relevant strings
+In order to facilitate translation within your JavaScript code, ensure that every relevant string is processed by the global function executeTranslation('') found in main.js. This step is crucial for enabling seamless translation capabilities.
+```
+executeTranslation(['class1', 'class2']); // Example with an array of class names
+executeTranslation('single-class'); // Example with a single class name
+```
+### Add a block comment to the top of the file
+To create a similar comment for a JavaScript file, you should start with a multi-line comment block (enclosed in /** and */), then provide key details such as the file's purpose, version, author, and any dependencies, each on a new line, and use appropriate tags like @fileoverview, @version, @author, and @dependency for clarity and organization.
+```
+/**
+ * Popup Scripts
+ * 
+ * @fileoverview Handles popups on the website. This script is dependent on main.js.
+ * @version 1.1
+ * @author Linden May
+ * @dependency main.js
+ */
 ```
 
 
