@@ -1,7 +1,7 @@
 To ensure consistent code quality throughout our site, we must adhere to these coding standards, formatting and rules.
 
 ### Encourage use of ChatGPT.
-By utilizing ChatGPT, you can save time, get quick answers and solutions. And, the code is usually of a high quality. Hence, it is strongly recommended.
+Using ChatGPT can significantly save time and provide rapid responses and solutions. Typically, the code offered is of high quality, making it a highly recommended resource.
 
 ### Do not use jQuery. Always use vanilla JavaScript.
 Utilizing vanilla JavaScript minimizes dependencies and file counts by eliminating the need for additional libraries or frameworks.
@@ -307,3 +307,5 @@ Update your code accordingly.
 
 ### Minify your code
 Finally, backup then minify your code and ensure all the tasks are working prefectly in the minified code. To minify your code, visit this link [https://minify-js.com/](https://minify-js.com/). If the minified code breaks, try to establish which part breaks and update the unminified code, then minify again and test. Once confirmed monifed workds seamlessly, restoreto the unminified code and submt for approval stating that you have tested with minified.
+
+It's crucial to remember that before you proceed with minification, all instances of console.logs or console.errors should be commented out. I typically use a search for the string 'console' and then update all occurrences by prefixing them with '//console', effectively commenting them out in a single action."
