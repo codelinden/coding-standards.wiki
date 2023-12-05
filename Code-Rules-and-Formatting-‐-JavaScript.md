@@ -246,8 +246,22 @@ const text = alert("Hello World")
 const text = alert("Hello World");
 ```
 ### Translate all relevant strings
-To enable translation, make sure all applicable string in your JavaScript are translated by adding the class to the function: executeTranslation('').
+In order to facilitate translation within your JavaScript code, ensure that every relevant string is processed by the global function executeTranslation('') found in main.js. This step is crucial for enabling seamless translation capabilities.
 ```
 executeTranslation(['class1', 'class2']); // Example with an array of class names
 executeTranslation('single-class'); // Example with a single class name
 ```
+### Naming Constants to avoid clashes
+To enhance clarity and avoid potential conflicts in naming, it's advisable to prefix constant names with a descriptor related to their function. For instance, instead of using a generic term like userID, a more specific alternative such as chimeUserID should be employed. This practice helps in maintaining organized and unambiguous code, particularly in larger projects where userID may be used in multiple scripts.
+```
+// Incorrect format.
+const userID;
+
+// Correct format.
+const chimeUserId;
+```
+
+
+
+
+
