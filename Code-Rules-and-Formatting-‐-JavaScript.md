@@ -245,12 +245,9 @@ const text = alert("Hello World")
 // Correct format.
 const text = alert("Hello World");
 ```
-### Translate and wrap all relevant strings, including headings
-To enable translation, make sure all applicable strings are wrapped in the translate() function.
+### Translate all relevant strings
+To enable translation, make sure all applicable string in your JavaScript are translated by adding the class to the function: executeTranslation('').
 ```
-// Incorrect format.
-const text = alert("Hello World")
-
-// Correct format.
-const text = alert("Hello World");
+executeTranslation(['class1', 'class2']); // Example with an array of class names
+executeTranslation('single-class'); // Example with a single class name
 ```
