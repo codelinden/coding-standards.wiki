@@ -278,8 +278,10 @@ To create a similar comment for a JavaScript file, you should start with a multi
  * @dependency main.js
  */
 ```
-
-
-
-
+### Use unique classes for query selectors
+When working with "Utility-first" or "Atomic" CSS, selecting elements using query selectors can be challenging. It's advisable to refrain from using utility CSS classes or IDs for this purpose. Instead, opt for unique classes dedicated to selection. Make sure that each class you use for querying is linked to a distinct element. To create a unique class name for the element you intend to target, you can use a tool like the one found at https://playground.codelinden.com/randomClassName/. This tool helps generate a unique class name, which you can then apply to your element. Using this approach simplifies your queries, as you only need to target this specific class. If you encounter a class formatted as elm_{string}, it's an indication that this class is uniquely associated with its element, making it straightforward for querying.
+```
+<!-- Note: elm_QxWbiI is the unique class to identify this element -->
+<div class="elm_QxWbiI link"></div>
+```
 
