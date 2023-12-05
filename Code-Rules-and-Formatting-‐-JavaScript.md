@@ -269,6 +269,9 @@ executeTranslation('single-class'); // Example with a single class name
 ### Use Fetch for Standardization
 Instead of Axios, Ajax, or XMLHttpRequest, we exclusively utilize the Fetch API for standardized, modern, and consistent data fetching across our projects.
 
+### WordPress REST API Local URL Format
+When defining REST API URLs for local WordPress environments, use a constant like const apiUrl = `/wp-json/fs/v1/translate/`;, which omits the domain name for simplicity and adaptability within the local setup.
+
 ### Add a block comment to the top of the file
 To create a similar comment for a JavaScript file, you should start with a multi-line comment block (enclosed in /** and */), then provide key details such as the file's purpose, version, author, and any dependencies, each on a new line, and use appropriate tags like @fileoverview, @version, @author, and @dependency for clarity and organization.
 ```
