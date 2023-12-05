@@ -272,7 +272,7 @@ To create a similar comment for a JavaScript file, you should start with a multi
 /**
  * Popup Scripts
  * 
- * @fileoverview Handles popups on the website. This script is dependent on main.js.
+ * @fileoverview Handles popups on the website.
  * @version 1.1
  * @author Linden May
  * @dependency main.js
