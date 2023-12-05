@@ -1,5 +1,8 @@
 To ensure consistent code quality throughout our site, we must adhere to these coding standards, formatting and rules.
 
+### Encourage use of ChatGPT.
+By utilizing ChatGPT, you can save time, get quick answers and solutions. And, the code is usually of a high quality. Hence, it is strongly recommended.
+
 ### Do not use jQuery. Always use vanilla JavaScript.
 Utilizing vanilla JavaScript minimizes dependencies and file counts by eliminating the need for additional libraries or frameworks.
 
@@ -290,4 +293,17 @@ When working with "Utility-first" or "Atomic" CSS, selecting elements using quer
 <!-- Note: elm_QxWbiI is the unique class to identify this element -->
 <div class="elm_QxWbiI link"></div>
 ```
+### Code Audit
+Ask chatGPT the following questions:
+1. Audit this code and provide your views and recommendations {add all your code here}
+2. Audit this code, can you see any code that may likely break or result in errors? {add all your code here}
+3. Audit this code are there any security considerations? {add all your code here}
+4. Audit this code are there any performance considerations? {add all your code here}
+5. Audit this code can you identify any potential compatibility issues with different browsers or platforms? {add all your code here}
+6. Audit this code are there any best practices or coding standards that this code might not be adhering to? {add all your code here}
+7. Audit this code is there any part of this code that might not be scalable or could cause issues as the application grows? {add all your code here}
+8. Audit this code are there any dependencies used that are outdated or have known vulnerabilities? {add all your code here}
+Update your code accordingly.
+
+### Minify your code
 Finally, backup then minify your code and ensure all the tasks are working prefectly in the minified code. To minify your code, visit this link [https://minify-js.com/](https://minify-js.com/). If the minified code breaks, try to establish which part breaks and update the unminified code, then minify again and test. Once confirmed monifed workds seamlessly, restoreto the unminified code and submt for approval stating that you have tested with minified.
