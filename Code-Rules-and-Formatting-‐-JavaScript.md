@@ -53,7 +53,7 @@ Explanation:
 
 'reference_code = ' + 'ff7sjr3': A unique reference code to locate the log in the file. This code must be obtained from [https://wintelguy.com/passgen.pl](https://wintelguy.com/passgen.pl). The uniqueness of this code is exceptionally high.
 
-### Use Debugging Console Logs
+### Minimize alert() usage
 Prefer console logs; never use alert.
 
 ### Minimize the occurrence of timeouts and, wherever feasible, implement or utilize event listeners.
@@ -138,7 +138,7 @@ function calculateProduct(a, b) {
 ```
 ### Ensure thorough documentation with extensive comments in the code. 
 ```
-// Finds and returns the largest number in an array.
+// Function to inds and returns the largest number in an array.
 function findLargestNumber(numbers) {
     // Initialize a variable to hold the largest number.
     // Initially set to the first element of the array.
