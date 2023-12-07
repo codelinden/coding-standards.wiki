@@ -258,10 +258,10 @@ executeTranslation('single-class'); // Example with a single class name
 To enhance clarity and avoid potential conflicts in naming, it's advisable to prefix constant and function names with a descriptor related to their function. For instance, instead of using a generic term like userID, a more specific alternative such as chimeUserID should be employed. This practice helps in maintaining organized and unambiguous code, particularly in larger projects where userID may be used in multiple scripts.
 ```
 // Incorrect format.
-function setUserId;
+function setUserId();
 
 // Correct format.
-function chimeSetUserId;
+function chimeSetUserId();
 
 // Incorrect format.
 const userID;
