@@ -1,4 +1,7 @@
-- [x] [Design new landing page](https://github.com/octocat/octoproject/issues/4)
-- [ ] [Translate content into supported languages](https://github.com/octocat/octoproject/issues/11)- [x] [Design new landing page](https://github.com/octocat/octoproject/issues/4)
-- [ ] [Translate content into supported languages](https://github.com/octocat/octoproject/issues/11)- [x] [Design new landing page](https://github.com/octocat/octoproject/issues/4)
-- [ ] [Translate content into supported languages](https://github.com/octocat/octoproject/issues/11)
+- [ ] 1
+- [ ] 2
+- [ ] 3
+- [ ] 4
+- [ ] 5
+- [ ] 6
+- [ ] 7
