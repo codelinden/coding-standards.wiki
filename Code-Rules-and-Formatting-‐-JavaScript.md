@@ -254,9 +254,15 @@ In order to facilitate translation within your JavaScript code, ask the CTO if y
 executeTranslation(['class1', 'class2']); // Example with an array of class names
 executeTranslation('single-class'); // Example with a single class name
 ```
-### Naming Constants to avoid clashes
-To enhance clarity and avoid potential conflicts in naming, it's advisable to prefix constant names with a descriptor related to their function. For instance, instead of using a generic term like userID, a more specific alternative such as chimeUserID should be employed. This practice helps in maintaining organized and unambiguous code, particularly in larger projects where userID may be used in multiple scripts.
+### Naming Constants and Functions to avoid clashes
+To enhance clarity and avoid potential conflicts in naming, it's advisable to prefix constant and function names with a descriptor related to their function. For instance, instead of using a generic term like userID, a more specific alternative such as chimeUserID should be employed. This practice helps in maintaining organized and unambiguous code, particularly in larger projects where userID may be used in multiple scripts.
 ```
+// Incorrect format.
+function setUserId;
+
+// Correct format.
+function chimeSetUserId;
+
 // Incorrect format.
 const userID;
 
