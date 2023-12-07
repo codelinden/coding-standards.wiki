@@ -306,6 +306,6 @@ Ask chatGPT the following questions:
 Update your code accordingly.
 
 ### Minify your code
-Finally, backup then minify your code and ensure all the tasks are working prefectly in the minified code. To minify your code, visit this link [https://minify-js.com/](https://minify-js.com/). If the minified code breaks, try to establish which part breaks and update the unminified code, then minify again and test. Once confirmed monifed workds seamlessly, restoreto the unminified code and submt for approval stating that you have tested with minified.
+Finally, backup then minify your code and ensure all the tasks are working prefectly in the minified code. To minify your code, visit this link [https://minify-js.com/](https://minify-js.com/). If the minified code breaks, try to establish which part breaks and update the unminified code, then minify again and test. Upon confirmation that the minified code functions flawlessly, revert to the unminified version with and submit it for approval. Please include a note in your submission confirming that you have conducted tests using the minified code.
 
-It's crucial to remember that before you proceed with minification, all instances of console.logs or console.errors should be commented out. I typically use a search for the string 'console' and then update all occurrences by prefixing them with '//console', effectively commenting them out in a single action."
+It's crucial to remember that before you proceed with minification, all instances of console.logs or console.errors should be commented out. I typically use a search for the string 'console' and then replace all occurrences by prefixing them with '//console', effectively commenting them out in a single action.
