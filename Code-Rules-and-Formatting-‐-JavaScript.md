@@ -249,7 +249,7 @@ const text = alert("Hello World")
 const text = alert("Hello World");
 ```
 ### Translate all relevant strings
-In order to facilitate translation within your JavaScript code, ensure that every relevant string is processed by the global function executeTranslation('') found in main.js. This step is crucial for enabling seamless translation capabilities.
+In order to facilitate translation within your JavaScript code, ask the CTO if you need to translate strings added to DOM from JavaScript. Translation is done with the global function executeTranslation('') found in main.js.
 ```
 executeTranslation(['class1', 'class2']); // Example with an array of class names
 executeTranslation('single-class'); // Example with a single class name
@@ -262,9 +262,6 @@ const userID;
 
 // Correct format.
 const chimeUserId;
-```
-### Translate all relevant strings
-In order to facilitate translation within your JavaScript code, ensure that every relevant string is processed by the global function executeTranslation('') found in main.js. This step is crucial for enabling seamless translation capabilities.
 ```
 executeTranslation(['class1', 'class2']); // Example with an array of class names
 executeTranslation('single-class'); // Example with a single class name
