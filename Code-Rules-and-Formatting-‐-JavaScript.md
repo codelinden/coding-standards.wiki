@@ -269,9 +269,6 @@ const userID;
 // Correct format.
 const chimeUserId;
 ```
-executeTranslation(['class1', 'class2']); // Example with an array of class names
-executeTranslation('single-class'); // Example with a single class name
-```
 ### Use Fetch for Standardization
 Instead of Axios, Ajax, or XMLHttpRequest, we exclusively utilize the Fetch API for standardized, modern, and consistent data fetching across our projects.
 
