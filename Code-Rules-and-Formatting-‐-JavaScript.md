@@ -51,7 +51,7 @@ Explanation:
 
 'filename.js = ' + 'filename.js': Represents the filename path for easy identification.
 
-'reference_code = ' + 'ff7sjr3': A unique reference code to locate the log in the file. This code must be obtained from [https://wintelguy.com/passgen.pl](https://wintelguy.com/passgen.pl). The uniqueness of this code is exceptionally high.
+'reference_code = ' + 'f7sr3': A unique reference code to locate the log in the file. This code must be obtained from [https://playground.codelinden.com/randomReferenceString/). The uniqueness of this code is exceptionally high.
 
 ### Minimize alert() usage
 Prefer console logs; never use alert.
